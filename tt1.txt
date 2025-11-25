@@ -8,3 +8,4 @@ echo "My name is $name"
 
 snvinlevnanv
 
+echo "$date"
