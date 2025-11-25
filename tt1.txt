@@ -1,3 +1,8 @@
 #!/bin/bash
 
 echo "This is test!!"
+
+name="kevin"
+
+echo "My name is $name"
+
