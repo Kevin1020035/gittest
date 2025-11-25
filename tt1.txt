@@ -6,6 +6,7 @@ name="kevin"
 
 echo "My name is $name"
 
-snvinlevnanv
+snvinlevnan
+echo "請刪除亂碼"
 
 echo "$date"
