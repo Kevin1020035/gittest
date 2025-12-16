@@ -33,7 +33,7 @@ class Homework:
         #keywords = {key: None for key in keys}                 # 可以根據輸入的數量改變keyword的數量
         keywords = {}
         for k in keys:
-            keywords[k] = None
+            keywords[k] = None                                 # 不推薦用none，Null較為合適
 
         with open(self.input_files[0], "r") as file:           # 開啟檔案
             for line in file:                                  # 逐行讀取
